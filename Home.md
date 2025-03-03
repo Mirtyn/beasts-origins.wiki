@@ -1,6 +1,6 @@
 Welcome to the Beasts Origins wiki!
 
-## List of origins
+## List of Origins
 * ### Werewolf
 * ### Naga
 * ### Wendigo
