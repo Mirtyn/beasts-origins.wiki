@@ -8,7 +8,7 @@ Welcome to the Beasts Origins wiki!
 * ### Gargoyle
 * ### Chimera
 
-## [List of Powers]
+## [List of Powers](https://github.com/Mirtyn/beasts-origins/wiki/Beasts-Origins:-List-of-Powers)
 * beasts_origins:werewolf/werewolf_form
 * beasts_origins:werewolf/werewolf_active
 * beasts_origins:werewolf/werewolf_inactive
