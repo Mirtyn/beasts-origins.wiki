@@ -1,4 +1,5 @@
 ## Vampire
+Vampires are cursed beings of the night, blessed with speed and regeneration in darkness but doomed to burn in sunlight, forever thirsting for the blood of the living.
 - **Night Stalker:** Gains speed in the moonlight but gets weakness in the sunlight.
 - **Blood:** The vampire needs blood just like hunger to survive.
 - **Blood Drainer:** Killing an entity gains you some blood and heals a heart.
