@@ -9,10 +9,10 @@ Welcome to the Beasts Origins wiki!
 * ### Chimera
 
 ## [List of Powers]
-* Cold Blooded
-* Dehydration
-* Fragile Body
-* Hydration Power
+* Cold Blooded `beasts_origins:naga/cold_blooded`
+* Dehydration `beasts_origins:naga/cold_blooded`
+* Fragile Body`beasts_origins:naga/cold_blooded`
+* Hydration Power`beasts_origins:naga/cold_blooded`
 * Poison Shield
 * Venomous Touch
 * Bat Form
