@@ -2,6 +2,7 @@ Welcome to the Beasts Origins wiki!
 
 ## [List of Origins](https://github.com/Mirtyn/beasts-origins/wiki/List-of-Origins)
 * [Werewolf](https://github.com/Mirtyn/beasts-origins/wiki/Werewolf-Origin)
+> Nagas are serpentine beings who thrive in water with enhanced agility and venomous attacks but weaken when dry or in cold environments.
 * [Naga](https://github.com/Mirtyn/beasts-origins/wiki/Naga-Origin)
 * [Wendigo](https://github.com/Mirtyn/beasts-origins/wiki/Wendigo-Origin)
 * [Vampire](https://github.com/Mirtyn/beasts-origins/wiki/Vampire-Origin)
