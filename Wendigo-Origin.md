@@ -1,4 +1,5 @@
 ## Wendigo
+A relentless predator cursed with eternal hunger, the Wendigo thrives in the cold and hunts its prey with terrifying speed, but its insatiable appetite comes at a cost.
 - **Endless Hunger:** Has an increased hunger drain rate. Killing regenerates some hunger.
 - **Hunger Driven:** When low on hunger gets strength.
 - **Rumbling Stomach:** Gets weakness after eating food.
