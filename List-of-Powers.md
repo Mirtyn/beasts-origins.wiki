@@ -1,4 +1,4 @@
-## Powers
+## Beasts Origins: List of Powers
 * beasts_origins:werewolf/werewolf_form
 * beasts_origins:werewolf/werewolf_active
 * beasts_origins:werewolf/werewolf_inactive
