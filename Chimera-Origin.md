@@ -1,4 +1,5 @@
 ## Chimera
+A monstrous fusion of beasts, the Chimera possesses overwhelming strength, agility, and the power to shift forms, but its unstable nature comes at a cost.
 - **Powers:** You have five super powers. You will only be able to use one of the five at random. They will change every time you sleep or die.
 - **Super Strength:** One of the five powers. This power gives you increased strength and resistance but heavily slows you and you need more food.
 - **Health Burst:** While having super strength you can give yourself a health boost.
