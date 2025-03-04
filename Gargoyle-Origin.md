@@ -1,4 +1,5 @@
 ## Gargoyle
+A living statue of stone, the Gargoyle is a sturdy and unyielding guardian, but its heavy frame and earthen form make movement a challenge.
 - **Stone Skin:** You have natural armor and knockback resistance but are slower. Arrows and projectiles do 50% less damage.
 - **Perch:** Slowly regenerates health while sneaking.
 - **Statue:** Can turn into a statue that takes no damage or knockback and cannot move. While a statue your armor breaks 5 times as fast. You get blindness. Explosions will break your statue form and damage your armor.
