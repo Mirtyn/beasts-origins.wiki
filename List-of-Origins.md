@@ -1,7 +1,7 @@
 ## Beasts Origins: List of Origins
-* ### Werewolf
-* ### Naga
-* ### Wendigo
-* ### Vampire
-* ### Gargoyle
-* ### Chimera
+* ### [Werewolf](https://github.com/Mirtyn/beasts-origins/wiki/Werewolf-Origin)
+* ### [Naga](https://github.com/Mirtyn/beasts-origins/wiki/Naga-Origin)
+* ### [Wendigo](https://github.com/Mirtyn/beasts-origins/wiki/Wendigo-Origin)
+* ### [Vampire](https://github.com/Mirtyn/beasts-origins/wiki/Vampire-Origin)
+* ### [Gargoyle](https://github.com/Mirtyn/beasts-origins/wiki/Gargoyle-Origin)
+* ### [Chimera](https://github.com/Mirtyn/beasts-origins/wiki/Chimera-Origin)
