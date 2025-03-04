@@ -1,0 +1,13 @@
+## Wendigo
+- **Endless Hunger:** Has an increased hunger drain rate. Killing regenerates some hunger.
+- **Hunger Driven:** When low on hunger gets strength.
+- **Rumbling Stomach:** Gets weakness after eating food.
+- **Primal Appetite:** Can only eat raw meat.
+- **Carnal Consumption:** Raw meat restores more hunger and saturation. And is immune to the hunger effect.
+- **Night Eyes:** Can see in the dark.
+- **Night Swiftness:** Gains speed at night.
+- **Predatory Vision:** Sneaking makes all nearby mobs glow.
+- **Limb Stalker:** Hitting an enemy slows them and makes them glow.
+- **Shadows Stalker:** Becomes invisible when sneaking in the darkness.
+- **Cold Friend:** When in cold biomes gains resistance. But when in very hot biomes gets slowness.
+- **Fire Curse:** Fire deals extra damage.
