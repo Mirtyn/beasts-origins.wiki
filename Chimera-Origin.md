@@ -9,3 +9,18 @@
 - **Burning Strength:** One of the five powers. Immunity to fire and lava. Hit entities get set on fire. Water and rain damages you.
 - **Demon Form:** While having burning strength you can turn into a demon with extra strength, speed and health. But you'll be slowed, get mining fatigue and need more food.
 - **Golden Curse:** Takes extra damage from golden weapons and tools.
+## Chimera Powers
+* beasts_origins:chimera/powers
+* beasts_origins:chimera/powers_resource
+* beasts_origins:chimera/super_strength
+* beasts_origins:chimera/health_burst
+* beasts_origins:chimera/health_burst_timer
+* beasts_origins:chimera/super_agility
+* beasts_origins:chimera/flight
+* beasts_origins:chimera/shadow
+* beasts_origins:chimera/ghost_form
+* beasts_origins:chimera/ghost_form_timer
+* beasts_origins:chimera/burning_strength
+* beasts_origins:chimera/demon_form
+* beasts_origins:chimera/demon_form_timer
+* beasts_origins:chimera/golden_curse
