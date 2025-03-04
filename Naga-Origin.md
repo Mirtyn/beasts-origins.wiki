@@ -1,4 +1,5 @@
 ## Naga
+Nagas are serpentine beings who thrive in water with enhanced agility and venomous attacks but weaken when dry or in cold environments.
 - **Cold Blooded:** Gets slowness in cold biomes and regeneration in warm biomes.
 - **Dehydration:** When out of water for to long you get weakness and start to exhaust until you rehydrate.
 - **Hydration Power:** swims much faster in water gains speed in the rain.
