@@ -7,3 +7,5 @@ Welcome to the Beasts Origins wiki!
 * ### Vampire
 * ### Gargoyle
 * ### Chimera
+
+## [List of Powers]
