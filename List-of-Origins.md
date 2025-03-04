@@ -1,4 +1,4 @@
-## List of Origins
+## Beasts Origins: List of Origins
 * ### Werewolf
 * ### Naga
 * ### Wendigo
