@@ -1,4 +1,4 @@
-### [Home](https://github.com/Mirtyn/beasts-origins/wiki)
+## [Home](https://github.com/Mirtyn/beasts-origins/wiki)
 ### [List of Origins](https://github.com/Mirtyn/beasts-origins/wiki/List-of-Origins)
 * [Werewolf](https://github.com/Mirtyn/beasts-origins/wiki/Werewolf-Origin)
 * [Naga](https://github.com/Mirtyn/beasts-origins/wiki/Naga-Origin)
