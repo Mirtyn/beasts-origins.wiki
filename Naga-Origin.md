@@ -5,3 +5,12 @@
 - **Venomous Touch:** Hitting an enemy with your hand poisons them.
 - **Poison Shield:** Immune to poison.
 - **Fragile Body:** Has three hearts less.
+## Naga Powers
+* beasts_origins:naga/cold_blooded
+* beasts_origins:naga/dehydration
+* beasts_origins:naga/dehydration_effect
+* beasts_origins:naga/dehydration_resource
+* beasts_origins:naga/hydration_power
+* beasts_origins:naga/venomous_touch
+* beasts_origins:naga/poison_shield
+* beasts_origins:naga/fragile_body
